@@ -1,59 +1,27 @@
 {
-   "DELAYED" : {
+   "ALL" : {
+      "TOTAL" : 20718,
       "GDAC" : {
-         "CORIOLIS" : [
-            476526
-         ],
-         "BODC" : [
-            106831
-         ],
          "CSIO" : [
-            82698
+            602
          ],
-         "NMDIS" : [
-            2388
-         ],
-         "MEDS" : [
-            62006
+         "CORIOLIS" : [
+            4214
          ],
          "JMA" : [
-            239083
+            2029
          ],
          "AOML" : [
-            1626358
-         ],
-         "KIOST" : [
-            16640
-         ],
-         "INCOIS" : [
-            76369
-         ],
-         "CSIRO" : [
-            238361
-         ],
-         "KMA" : [
-            35789
-         ]
-      },
-      "TOTAL" : 2963049
-   },
-   "ALL" : {
-      "TOTAL" : 20713,
-      "GDAC" : {
-         "CSIRO" : [
-            1270
-         ],
-         "KMA" : [
-            266
-         ],
-         "JMA" : [
-            2028
+            9847
          ],
          "KIOST" : [
             135
          ],
-         "AOML" : [
-            9844
+         "KMA" : [
+            266
+         ],
+         "BODC" : [
+            965
          ],
          "INCOIS" : [
             622
@@ -61,69 +29,101 @@
          "MEDS" : [
             749
          ],
-         "CORIOLIS" : [
-            4213
-         ],
-         "BODC" : [
-            965
+         "CSIRO" : [
+            1270
          ],
          "NMDIS" : [
             19
-         ],
-         "CSIO" : [
-            602
          ]
       }
    },
    "ACTIVE" : {
       "GDAC" : {
-         "INCOIS" : [
-            131
+         "KIOST" : [
+            23
          ],
          "AOML" : [
-            2574
+            2572
+         ],
+         "JMA" : [
+            148
+         ],
+         "CORIOLIS" : [
+            813
+         ],
+         "CSIRO" : [
+            276
          ],
          "CSIO" : [
             73
          ],
-         "KIOST" : [
-            23
+         "MEDS" : [
+            191
          ],
-         "BODC" : [
-            146
-         ],
-         "CORIOLIS" : [
-            805
-         ],
-         "JMA" : [
-            147
+         "INCOIS" : [
+            126
          ],
          "KMA" : [
             6
          ],
-         "MEDS" : [
-            208
-         ],
-         "CSIRO" : [
-            272
+         "BODC" : [
+            147
          ]
       },
-      "TOTAL" : 4385
+      "TOTAL" : 4375
    },
    "COLOR" : {
-      "INCOIS" : "#A5FF52",
-      "AOML" : "#0000A5",
-      "JMA" : "#FFFF00",
-      "KMA" : "#FFAA00",
-      "CSIRO" : "#00FFFF",
       "CSIO" : "#00AAFF",
-      "NMDIS" : "#A50000",
-      "BODC" : "#0000FF",
       "KORDI" : "#FF5500",
-      "CORIOLIS" : "#0055FF",
       "GTS" : "#52FFA5",
-      "MEDS" : "#FF0000"
+      "BODC" : "#0000FF",
+      "KMA" : "#FFAA00",
+      "NMDIS" : "#A50000",
+      "CSIRO" : "#00FFFF",
+      "INCOIS" : "#A5FF52",
+      "MEDS" : "#FF0000",
+      "JMA" : "#FFFF00",
+      "AOML" : "#0000A5",
+      "CORIOLIS" : "#0055FF"
    },
-   "DATE" : "24/11/2026"
+   "DATE" : "01/12/2026",
+   "DELAYED" : {
+      "GDAC" : {
+         "CSIO" : [
+            82698
+         ],
+         "KIOST" : [
+            16640
+         ],
+         "AOML" : [
+            1632295
+         ],
+         "JMA" : [
+            239083
+         ],
+         "CORIOLIS" : [
+            476526
+         ],
+         "NMDIS" : [
+            2388
+         ],
+         "CSIRO" : [
+            238702
+         ],
+         "INCOIS" : [
+            76369
+         ],
+         "MEDS" : [
+            62006
+         ],
+         "KMA" : [
+            35789
+         ],
+         "BODC" : [
+            106831
+         ]
+      },
+      "TOTAL" : 2969327
+   }
 }
 
