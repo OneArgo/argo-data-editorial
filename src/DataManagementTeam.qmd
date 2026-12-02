@@ -52,7 +52,7 @@ Each country is represented by one or several persons in charge of Argo data man
 | Europe | European coordination | Claire Gourcuff | Euro-Argo ERIC, Plouzané, France | claire.gourcuft@euro-argo.eu |
 | Europe | European coordination | Romain Cancouët | Euro-Argo ERIC, Plouzané, France | romain.cancouet@euro-argo.eu |
 | Europe | European coordination | Delphine Dobler | Euro-Argo ERIC, Plouzané, France | delphine.dobler@euro-argo.eu |
-| GERMANY | Delayed Mode Operator | Birgit Klein | Bundesamt fuer Seeschifffahrt und Hydrographie (BSH) Bernhard-Nocht-Str. 78 20359 Hamburg, Germany | birgit.klein@bsh.de |
+| GERMANY | Delayed Mode Operator | Meike Martins | Bundesamt fuer Seeschifffahrt und Hydrographie (BSH) Bernhard-Nocht-Str. 78 20359 Hamburg, Germany | meike.martins@bsh.de |
 | GERMANY | BGC Delayed Mode Operator | Henry Bittig | Leibniz Institute for Baltic Sea Research Warnemünde, Seestraße 15, 18119 Rostock-Warnemünde, Germany | henry.bittig@io-warnemuende.de |
 | INDIA | DAC & I-ARC | TVS Udaya Bhaskar | Indian National Centre for Ocean Information Services, Post Box No:21,"Ocean Valley",Gajularamaram B.O, Via- IDA Jeedimetla S.O, Hyderabad - 500 055, India. | uday@incois.gov.in |
 | INDIA | DAC & I-ARC | Pavan Kumar J. | Indian National Centre for Ocean Information Services, Post Box No:21,"Ocean Valley",Gajularamaram B.O, Via- IDA Jeedimetla S.O, Hyderabad - 500 055, India. | pavankumar.j@incois.gov.in |
